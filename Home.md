@@ -10,9 +10,15 @@ Weapons and Weapon Classes
  
 Light Weapons
 - Knife
+- Spear
+- Sword
+- Hammers
 
  Heavy Weapons
 - Greatsword
+- Lance
+- Polearms
+- Great Hammers
 
  Special Weapons
 - Miura's Legacy
